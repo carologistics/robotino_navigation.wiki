@@ -98,5 +98,3 @@ Once the robot is localized, use the 2D Nav Goal tool in Rviz2 to send a goal to
 ## Navigating on a known Map
 
 It also contains an optional integration for the [mps-map-gen](https://github.com/carologistics/mps-map-gen) tool, which is useful for the RoboCup Logistics League domain.
-
-## 
