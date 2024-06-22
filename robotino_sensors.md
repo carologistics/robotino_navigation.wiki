@@ -10,7 +10,7 @@ Additionally, we added two Sick TIM5XX lidars using 3D printed mounts.
 | IMU: Microinfinity | [Data sheet](https://ip.festo-didactic.com/InfoPortal/Robotino/document/gyro.pdf)           | [ROS2 Driver](https://github.com/robocup-logistics/ros2-robotino)       |
 
 ## Launching Sensor Bringup:
-This Assumes that the robotino driver or an appropriate simulations is running for the necessary odometry and IMU data.
+This Assumes that the robotino driver or an appropriate simulation is running for the necessary odometry and IMU data.
 
 To launch the ROS2 driver for Lidar sensors, static transforms for the lidars, as well as sensor fusion using Extended kalman filter run following command:
 
