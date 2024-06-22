@@ -4,7 +4,7 @@ Additionally, we added two Sick TIM5XX lidars using 3D printed mounts.
 
 ## List of sensors, product catalogue and drivers:
 
-| Sensor_name | Product catalogue | Ros2-DRiver  |
+| Sensor_name | Product catalogue | Ros2-Driver  |
 | --------    | --------          | --------     |
 | Sick Lidar - TIM5XX   | [Data sheet](https://cdn.sick.com/media/pdf/4/44/444/dataSheet_TiM571-2050101_1075091_en.pdf)      | [ROS2 DRiver](https://github.com/SICKAG/sick_scan_xd)      |
 | IMU: Microinfinity | [Data sheet](https://ip.festo-didactic.com/InfoPortal/Robotino/document/gyro.pdf)           | [ROS2 Driver](https://github.com/robocup-logistics/ros2-robotino)       |
