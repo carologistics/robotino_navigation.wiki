@@ -41,7 +41,7 @@ colcon build --symlink-install
 Finally, make sure to source the workspaces before usage:
 
 ```bash
-source /opt/ros/humble/setup.bash
+source /opt/ros/jazzy/setup.bash
 source ~/robotino-navigation_deps_ws/install/setup.bash
 source ~/robotino-navigation_ws/install/setup.bash
 ```
