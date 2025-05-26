@@ -25,7 +25,7 @@ After installation, build the dependency workspace first with the following sequ
   2. Build the package "laser_scan_integrator":
 ```bash
 cd ~/robotino-navigation_deps_ws
-colcon build --packages-select laser_scan_integrator --symlink-install
+colcon build --packages-select laser_scan_integrator_msg laser_scan_integrator  --symlink-install
 ```
   3. (Optional) Build the robotino driver:
 ```bash
