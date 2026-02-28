@@ -22,9 +22,7 @@ ros2 launch robotino_sensors robotino_sensorbringup.launch.py namespace:=robotin
 For mapping the environment, first launch the driver bringup, ensure the joystick device is connected with correct device ID (by default, device_id=0), then launch the SLAM toolbox by running the following command in the root of your workspace:
 
 ```bash
-    ros2 launch robotino_navigation robotino_bringup.launch.py namespace:=robotinobase1 launch_mps_map_gen:=f
-alse host_params_file:=robotinobase1_nav2_params.yaml slam:=true
-
+    ros2 launch robotino_slamtoolbox robotino_slam.launch.py namespace:=robotinobase1
 ```
 
 Map the environment using the joystick, once the map is ready, save the map by running the following command in the root of your workspace:
