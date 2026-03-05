@@ -29,7 +29,7 @@ alse host_params_file:=robotinobase1_nav2_params.yaml slam:=true
 Map the environment using the joystick, once the map is ready, save the map by running the following command in the root of your workspace:
 
 
-    ros2 run nav2_map_server map_saver_cli -f ~/robotino-navigation_ws/src/robotino-navigation/robotino_navigation/map/<name of map file>
+    ros2 run nav2_map_server map_saver_cli -f ~/ros2/robotino_navigation_ws/src/robotino_navigation/robotino_navigation/map/<name of map file>
 
 ## Navigating on a known Map
 
